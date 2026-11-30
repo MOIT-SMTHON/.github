@@ -21,14 +21,6 @@
 - 친구는 **직접 그곳에 가야만** 추억을 열 수 있습니다. 가까워질수록 안개 → 정확한 위치 → 열기 순으로 드러납니다.
 - 추억이 있다는 사실은 근처에 가서야 알게 됩니다. 묻었다는 알림도, 다른 사람의 추억 개수도 보여 주지 않습니다.
 
-## 시연 영상
-
-서울숲을 걸으며 친구의 추억을 400m → 200m → 100m 단계로 찾아가 여는 과정을 58초에 담았습니다.
-
-<a href="https://github.com/MOIT-SMTHON/.github/blob/main/profile/assets/demo.mp4">
-  <img src="assets/demo-poster.jpg" alt="MOIT 시연 영상 (58초)" />
-</a>
-
 ## 가까이 갈수록 드러나는 추억
 
 ![거리에 따라 세 단계로 바뀌는 지도 화면](assets/stages.jpg)
